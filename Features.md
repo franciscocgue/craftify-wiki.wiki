@@ -1,5 +1,11 @@
 This list will hopefully include the full list of features. Features might change, be added, or removed during development, so keep in mind that the list might not be 100% updated.
 
+Being an image worth a thousand words...
+
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/7be5163d-4753-48e6-8f8c-1679a66569bc)
+
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/edabca38-9292-4e57-b95b-8ceaba763d30)
+
 ## Settings
 
 * Global state management
