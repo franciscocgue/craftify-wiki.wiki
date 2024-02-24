@@ -1,13 +1,13 @@
 Welcome to the craftify wiki!
 
+_Get started creating apps with no-code & low-code!_
+
 This is the Wiki for the [craftify repo](https://github.com/franciscocgue/craftify).
 If you are interested and would like to take a look at the code or discuss, let me know! =)
 
 
 ***
 
-
-Get started creating apps with no-code & low-code!
 
 ## About
 
