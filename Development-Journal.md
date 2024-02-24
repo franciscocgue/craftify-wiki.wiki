@@ -1,4 +1,8 @@
-## Development
+## What you may find here
+
+This section shows snapshots during the development: features added, bugs fixed, application screenshots, evolution, etc.
+
+It is not intended to be exhaustive though.
 
 ### Day 1
 
