@@ -19,13 +19,14 @@ Basically, the main page should include
 - properties palette
 - application tree
 
-![mega basic layout](./public/image_d01.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/0a3d2473-b0c1-411e-86ed-628d7db61c85)
 
 ### Day 2
 
 Slightly better layout and drag and drop functionality! 🥳
 
-![alt text](./public/image_d02.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/5b9d5ccb-b633-41c3-925b-92f0765e9c0d)
+
 
 Using the cool [dnd kit](https://dndkit.com/), we are able to drag and drop a few components into the canvas.
 
