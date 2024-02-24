@@ -4,7 +4,7 @@ This list will hopefully include the full list of features. Features might chang
 
 * Global state management
 * Default component properties defined
-* and design theming
+* Theming
 
 ## Designer Window Sections
 
