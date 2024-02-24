@@ -46,7 +46,7 @@ Visually there is not much of a difference with respect to Day 2, but functional
 - Better positioning of dragged components (long story short, solved some positioning issues due to e.g., having the component palette scrolled-down before dragging; custom dnd kit modifiers and collision detectors where used)
 - Using [Ant Design](https://ant.design/) for (re-)usable components
 
-![alt text](./public/image_d03.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/9393fb67-2b52-43fb-9c4e-70683d511a56)
 
 ### Day 4
 
@@ -55,9 +55,9 @@ New features:
 * More accurate component positioning and better dragging experience
 * Selectable components (will be useful later on for the _Component Palette_)
 
-![alt text](./public/image_d04_1.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/28141068-a065-4527-a3ef-474bd2a405a9)
 
-![alt text](./public/image_d04_2.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/986d9708-4ce1-4a88-8657-c3f567a3e080)
 
 Once again, visually not much has changed. It seems positioning components with `position: absolute` in a `position: relative` container in dnd kit is not that much fun, meaning that the `left` (etc.) attributes of the dragged component is no longer that of the dragged one, but of the inmediate container. 
 
@@ -74,7 +74,7 @@ Main new features
 * Better TS types for component properties
 * ant design theme (currently fixed as dark mode)
 
-![alt text](./public/image_d05.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/8437ad08-bc4b-49bb-bff0-aa8b21a28a88)
 
 ### Day 6
 
@@ -89,7 +89,7 @@ Minor improvements and fixes, including:
 * Dependent properties; example: giving a specific value for property X might make property Y not editable.
 * Contextual help
 
-![alt text](./public/image_d07.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/3362ce8e-cf71-4ed7-a8c9-4c3fb8e80b44)
 
 
 ### DAY 8
@@ -99,10 +99,10 @@ Minor improvements and fixes, including:
   * **Note**: these things might seem like nothing (and they are), but the logic behind is quite interesting (and almost messy), including tracking onKeyUp and onKeyDown events of several keys; of course it also makes the user's life easier
 * Selection of multiple components (with _Control_ down); and their deletion on _Del_ pressed!
 
-![alt text](./public/image_d08_1.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/4a3decd9-1b13-473b-8536-035834abfa4c)
 
 
-![alt text](./public/image_d08_2.png)
+![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/aeefe101-99c3-4175-8700-7c6173dc7062)
 
 
 ### DAY TODO
