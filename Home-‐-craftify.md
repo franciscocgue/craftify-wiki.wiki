@@ -1,5 +1,3 @@
-# Craftify
-
 Welcome to the craftify wiki!
 
 This is the Wiki for the [craftify repo](https://github.com/franciscocgue/craftify).
