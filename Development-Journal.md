@@ -105,7 +105,7 @@ Minor improvements and fixes, including:
 ![image](https://github.com/franciscocgue/craftify-wiki/assets/106153585/aeefe101-99c3-4175-8700-7c6173dc7062)
 
 
-### DAY TODO
+### DAY 9
 
 * Removed constraint on canvas bottom side: components can be dragged further down ("outside of 100vh")
 * Default y (top) when creating component is px ("anchor") instead of % (relative); copes better with previous change.
