@@ -108,7 +108,14 @@ Minor improvements and fixes, including:
 ### DAY 9
 
 * Removed constraint on canvas bottom side: components can be dragged further down ("outside of 100vh")
-* Default y (top) when creating component is px ("anchor") instead of % (relative); copes better with previous change.
+* Default y (top) when creating component is px ("anchor") instead of % (relative); copes better with previous change
+* x (left) and width defaults on the other hand, changed to relative, to be more responsive and simple for the user
+* fix: dragging showed "old size" when dragging after window was resized
+* feature: center align horizontally
+* feature: resizable components by dragging on the canvas
+
+
+### DAY TODO
 
 * Brainstorm: how to simplify positioning
   * flexbox containers where components can be dragged
